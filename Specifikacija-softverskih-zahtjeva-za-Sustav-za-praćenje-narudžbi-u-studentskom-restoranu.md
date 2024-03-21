@@ -1,4 +1,4 @@
-# Specifikacija softverskih zahtjeva za Sustav za praćenje narudžbi u studentskom restoranu
+# Specifikacija zahtjeva
 ## 1. UVOD
 ### 1.1. Svrha
 
