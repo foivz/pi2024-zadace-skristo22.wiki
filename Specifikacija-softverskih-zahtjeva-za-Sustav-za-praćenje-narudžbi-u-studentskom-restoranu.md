@@ -15,6 +15,8 @@ Dokument je pisan prema predlošku definiranom u dokumentu _IEEE 830-1998 Recomm
 
 ## 1.4. Reference
 
+https://ieeexplore.ieee.org/document/720574
+
 ## 1.5. Struktura dokumenta
 
 # 2. OPĆENITI OPIS
