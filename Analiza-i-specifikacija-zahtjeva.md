@@ -84,6 +84,10 @@ Sustav bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) 
 
 ### 2.5. Pretpostavke i ovisnosti
 
+
+
 ### 2.6. Ostalo
+
+Nije uočena potreba za objašnjenjem drugih aspekata.
 
 ## 3. FUNKCIONALNI ZAHTJEVI
