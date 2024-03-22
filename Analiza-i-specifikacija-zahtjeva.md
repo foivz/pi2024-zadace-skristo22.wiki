@@ -84,7 +84,7 @@ Sustav bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) 
 
 ### 2.5. Pretpostavke i ovisnosti
 
-
+nesto
 
 ### 2.6. Ostalo
 
