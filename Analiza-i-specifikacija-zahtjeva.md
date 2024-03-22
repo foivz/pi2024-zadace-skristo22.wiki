@@ -80,7 +80,7 @@ Osnovni korisnici sustava su studenti koji svakodnevno naručuju hranu u menzi. 
  
 ### 2.4. Ograničenja
 
-Sustav bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) koji su zaštićeni GDPR-om, samo studenti i zaposlenici bi imali pristup takvim podacima. 
+Sustav bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) koji su zaštićeni GDPR-om, stoga treba ograničiti pristup tako da samo studenti i zaposlenici bi imali pristup takvim podacima. Pristup aplikaciji će imati samo studenti koji ispunjavaju uvjete, točnije kojima je potvrđena valjanost studentskih prava. Recenziranje jela će biti moguće unutar 24 sata od naručivanja, nakon toga student neće biti u mogućosti dati povratnu informaciju. Zlouporaba sustava će se spriječiti tako da narudžbu student može recenzirati samo jednom uz uvjet da je u sustavu ta narudžba povezana s tim studentom. S obzirom da studenti s dobivenim bodovima mogu plaćati narudžbe, nakon plaćanja studentu će se smanjiti saldo kupona. Nadalje, u aplikaciji će se moći naručiti isključivo čitav meni, a ne pojedine stavke menija. Svaki meni mora sadržavati po jednu stavku iz svake kategorije koja je navedena u opsegu zahtjeva.
 
 ### 2.5. Pretpostavke i ovisnosti
 
