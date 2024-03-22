@@ -84,10 +84,18 @@ Sustav bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) 
 
 ### 2.5. Pretpostavke i ovisnosti
 
-Tijekom izrade sustava se ne očekuje unaprijeđenje tehnologija koje će se koristiti.
+Tijekom izrade sustava se ne očekuje unaprijeđenje tehnologija koje će se koristiti. Jedine izmjene koje će se događati su izmjene ponude hrane jer se meni mijenja svaki dan te uvođenjem novih ponuda i uklanjanjem onih koje nisu dostigle očekivane recenzije neće utjecati na samu strukturu sustava. Ne očekivaju se veće promjene koje će dovesti do problema u radu sustava.
 
 ### 2.6. Ostalo
 
 Nije uočena potreba za objašnjenjem drugih aspekata.
 
 ## 3. FUNKCIONALNI ZAHTJEVI
+
+| Identifikator   | FZ-1 |
+|-----------------|------|
+| Zahtjev         |      |
+| Obrazloženje    |      |
+| Način provjere  |      |
+| Prioritet [1-5] |      |
+| Izvor           |      |
