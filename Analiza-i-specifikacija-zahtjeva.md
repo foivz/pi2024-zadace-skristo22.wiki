@@ -65,7 +65,18 @@ U kontekstu odnosa s drugim sustavima, rješenje radi  uz pomoć ISSP-a i vanjsk
 
 ### 2.2. Funkcije proizvoda
 
+Korisnici novog sustava za praćenje narudžbi od softvera očekuju:
+
+* Brži i jednostavniji proces naručivanja
+* Mogućnost praćenja statusa narudžbe
+* Slanje povratnih informacija o obrocima
+* Nagrade za recenziranje
+* Praćenje najpopularnijih jela
+* Izvještavanje o brzini pripreme
+
 ### 2.3. Karakteristike korisnika
+
+
 
 ### 2.4. Ograničenja
 
