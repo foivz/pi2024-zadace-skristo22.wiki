@@ -100,6 +100,6 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Prioritet [1-5] |      |
 | Izvor           |      |
 
-## 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
-# 4. NEFUNKCIONALNI ZAHTJEVI
+## 4. NEFUNKCIONALNI ZAHTJEVI
