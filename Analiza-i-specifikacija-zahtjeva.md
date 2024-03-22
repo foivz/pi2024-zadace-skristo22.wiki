@@ -76,9 +76,11 @@ Korisnici novog sustava za praćenje narudžbi od softvera očekuju:
 
 ### 2.3. Karakteristike korisnika
 
-
-
+Osnovni korisnici sustava su studenti koji svakodnevno naručuju hranu u menzi. Oni će se redovno prijavljivati u sustav, naručivati i recenzirati hranu, pregledavati jelovnike i pratiti narudžbe. S obzirom da su studenti većinom mlade osobe, vrlo su vješti u korištenju tehnologije. Zaposlenici menze, uključujući blagajnike i voditelja, će sustav koristiti u poslovne svrhe. Dakle, evidencija narudžbi, administracija sustava, generiranje izvještaja i nadzor statusa narudžbi su ključne aktivnosti koje će raditi zaposlenici. Oni će možda trebati podršku pri korištenju sustava i tehnologija jer su te aktivnosti kompeksnije od onih koje studenti rade.
+ 
 ### 2.4. Ograničenja
+
+Sustav bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) koji su zaštićeni GDPR-om, samo studenti i zaposlenici bi imali pristup takvim podacima. 
 
 ### 2.5. Pretpostavke i ovisnosti
 
