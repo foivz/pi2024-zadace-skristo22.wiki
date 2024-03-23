@@ -220,7 +220,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-13 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti definiranje menija za svaki dan u tjednu. |
-| Obrazloženje    | Za svaki dan u tjednu, zaposlenici će definirati tri menija  |
+| Obrazloženje    | Za svaki dan u tjednu, zaposlenici će definirati tri menija koji će sadržavati po jednu stavku iz kategorija: juha, glavno jelo, prilog, desert. |
 | Način provjere  |  |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
