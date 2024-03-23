@@ -105,10 +105,21 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-2 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti naručivanje hrane. |
-| Obrazloženje    | Studenti će u aplikaciji moći pregledavati menije za određeni dan. Nakon odabira menija, narudžba se evidentira  |
-| Način provjere  |  |
-| Prioritet [1-5] |  |
+| Obrazloženje    | Studenti će u aplikaciji moći pregledavati menije za određeni dan. Nakon odabira menija narudžba se evidentira. |
+| Način provjere  | Kada student naruči meni, zaposlenik menze provjerava je li narudžba zaprimljena. Također, bit će moguće naručiti samo čitav meni umjesto pojedinih stavki. |
+| Prioritet [1-5] | 1 |
 | Izvor           | SCVZ |
+
+<br/>
+
+| Identifikator   | FZ-3 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti recenziranje obroka. |
+| Obrazloženje    | Nakon naručivanja otvorit će se mogućnost recenziranja koja će ostati otvorena 24 sata. Recenzirat će se okus i količina na skali od 1 do 5. Ako student želi, može napisati dodatni komentar uz recenziju. |
+| Način provjere  | Jednu narudžbu može recenzirati samo jedan student koji je stvorio navedenu narudžbu. Nadalje, mora postojati narudžba povezana sa studentom i obrokom koje je naručio. Nakon 24 sata od naručivanja zaključat će se mogućnost recenziranja. |
+| Prioritet [1-5] | 2 |
+| Izvor           | SCVZ |
+
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
