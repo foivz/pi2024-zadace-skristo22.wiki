@@ -94,11 +94,21 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 
 | Identifikator   | FZ-1 |
 |-----------------|------|
-| Zahtjev         | Sustav će omogućiti prijavu samo korisnicima koji ispunjavaju uvjete |
-| Obrazloženje    |      |
-| Način provjere  |      |
-| Prioritet [1-5] |   1  |
-| Izvor           |      |
+| Zahtjev         | Sustav će omogućiti prijavu samo korisnicima koji ispunjavaju uvjete. |
+| Obrazloženje    | Sustav će koristiti samo studenti kojima su potvrđena studentska prava u ISSP-u. <br/> Ostali građani neće moći pristupiti aplikaciji, tako će se spriječiti zlouporaba. |
+| Način provjere  | Prilikom prijave će se unositi JMBAG ili podaci s X-ice. Ako podaci odgovaraju studentu koji ima pravo na prehranu u menzi, prijava će biti uspješna. Ako podaci ne odgovaraju studentu koji ima pravo na prehranu u menzi, prijava neće biti uspješna što rezultira vraćanjem na registracijsku stranicu. |
+| Prioritet [1-5] |  1  |
+| Izvor           | SCVZ |
+
+<br/>
+
+| Identifikator   | FZ-2 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti naručivanje hrane. |
+| Obrazloženje    | Studenti će u aplikaciji moći pregledavati menije za određeni dan. Nakon odabira menija, narudžba se evidentira  |
+| Način provjere  |  |
+| Prioritet [1-5] |  |
+| Izvor           | SCVZ |
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
