@@ -65,7 +65,7 @@ U 5. poglavlju <br/><br/>
 ### 2.1. Perspektiva proizvoda
 
 Novo softversko rješenje za podršku u radu SCVZ-a nije samostalno i neovisno, već je dio informacijskog sustava koji obuhvaća mnogo različitih aspekata poslovanja i usluga koje su dostupne studentima. Također, rješenje surađuje s drugim sustavima unutar SCVZ-a, kao i s vanjskim sustavima. <br/>
-U kontekstu odnosa s drugim sustavima, rješenje radi  uz pomoć ISSP-a i vanjskih sustava za upravljanje financijama. Provjera valjanosti studentskih prava se vrši prema ISSP-u, a kartično plaćanje i praćenje transakcija je omogućeno vanjskim sustavima za upravljanje financijama. Budući da se studentima dodjeljuju poklon bodovi koji se mogu pretvoriti u kupone, integracija sa sustavima za upravljanje financijama omogućava praćenje, izdavanje i korištenje kupona kao načina plaćanja. Novo rješenje bi mogao koristiti bazu podataka kako za pohranu podataka o narudžbama, studentima i recenzijama. Uz to, operacijski sustav koji bi mogao podržati rješenje bi mogao biti Windows. Kako bi podržalo _à la carte_ naručivanje, rješenje mora koristiti tehnologije poput Bluetooth ili NFC uređaja za komunikaciju s POS (Point of Sale) sustavom u restoranu. Takva komunkacija omogućava prenošenje narudžbi iz aplikacije u sustav na daljnu obradu.
+U kontekstu odnosa s drugim sustavima, rješenje radi  uz pomoć ISSP-a i vanjskih sustava za upravljanje financijama. Provjera valjanosti studentskih prava se vrši prema ISSP-u, a kartično plaćanje i praćenje transakcija je omogućeno vanjskim sustavima za upravljanje financijama. Budući da se studentima dodjeljuju poklon bodovi koji se mogu pretvoriti u kupone, integracija sa sustavima za upravljanje financijama omogućava praćenje, izdavanje i korištenje kupona kao načina plaćanja. Novo rješenje bi mogao koristiti bazu podataka za pohranu podataka o narudžbama, studentima i recenzijama. Uz to, operacijski sustav koji bi mogao podržati rješenje bi mogao biti Windows. Kako bi podržalo _à la carte_ naručivanje, rješenje mora koristiti tehnologije poput Bluetooth ili NFC uređaja za komunikaciju s POS (Point of Sale) sustavom u restoranu. Takva komunkacija omogućava prenošenje narudžbi iz aplikacije u sustav na daljnu obradu.
 
 ### 2.2. Funkcije proizvoda
 
@@ -109,8 +109,8 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-2 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti naručivanje hrane. |
-| Obrazloženje    | Studenti će u aplikaciji moći pregledavati ponudu za određeni dan. Nakon odabira obroka, sustav će evidentirati narudžbu koja će ići u rpoces pripreme. |
-| Način provjere  |  |
+| Obrazloženje    | Studenti će u aplikaciji moći pregledavati ponudu za određeni dan. Nakon odabira obroka, sustav će evidentirati narudžbu koja će ići u proces pripreme. |
+| Način provjere  | Ako nakon pregledavanja ponude student naruči obrok i plati, sustav će evidentirati narudžbu te poslati ispisati povratnu informaciju da je narudžba zaprimljena. |
 | Prioritet [1-5] | 1 |
 | Izvor/Porijeklo | SCVZ |
 
@@ -229,4 +229,52 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
+U inicijalnoj verziji softverskog rješenja će biti realizirani zahtjevi s prioritetima 1 i 2, a to su:
+
+* **FZ-1** - Sustav će omogućiti prijavu samo korisnicima koji ispunjavaju uvjete.
+* **FZ-2** - Sustav će omogućiti naručivanje hrane.
+* **FZ-3** - Sustav će omogućiti praćenje statusa narudžbe.
+* **FZ-4** - Sustav će omogućiti recenziranje obroka.
+* **FZ-5** - Sustav će omogućiti brisanje obroka koji nemaju zadovoljavajuću ocjenu.
+* **FZ-6** - Sustav će omogućiti dodjelu poklon bodova.
+* **FZ-7** - Sustav će omogućiti plaćanje narudžbe kuponima.
+* **FZ-8** - Sustav će omogućiti prikaz raspoloživih poklon bodova.
+* **FZ-12** - Sustav će omogućiti definiranje kataloga.
+* **FZ-13** - Sustav će omogućiti definiranje menija za svaki dan u tjednu.
+
+U narednim verzijama će se realizirati ostali zahtjevi s prioritetima 3 i 5, a to su:
+
+* **FZ-9** - Sustav će omogućiti uvid u najpopularnije obroke za određeni period.
+* **FZ-10** - Sustav će omogućiti izvještaj o brzini pripreme jela.
+* **FZ-11** - Sustav će omogućiti evidentiranje uobičajenih narudžbi.
+
 ## 4. NEFUNKCIONALNI ZAHTJEVI
+
+### 4.1. Izgled softvera
+
+* **NFZ-1** - Sustav će uspostaviti interakciju s korisnikom uz pomoć grafičkog sučelja.
+* **NFZ-2** - Sustav će biti napravljen u modernom stilu s jasnim i jednostavnim ikonama i dobro ograniziranim rasporedom elemenata
+
+### 4.2. Upotrebljivost softvera
+
+* **NFZ-3** - Sustav će imati sučelje koje je intuitivno za korištenje
+* **NFZ-4** - Sustav će korisnicima nuditi opciju omogućavanja visokog kontrasta koje će pomoći osobama sa slabijim vidom ili disleksijom
+
+### 4.3. Performanse softvera
+
+* **NFZ-5** - Sustav će biti dostupan korisnicima isključivo tijekom radnog vremena studentskog restorana
+* **NFZ-6** - Sustav će morati biti vrlo precizan kada je u pitanju računanje cijene ili statističkih podataka.
+
+### 4.4. Izvođenje softvera i okruženje
+
+* **NFZ-7** - Sustav će biti namijenjen za korištenje na računalima koji imaju instaliran Windows 10 ili noviju veriju Windows operacijskog sustava
+
+### 4.5. Sigurnost i privatnost
+
+* **NFZ-8** - Sustav će ograničiti korištenje softvera tako da samo studenti s pravom na subvenciju u menzi i zaposlenici menze mogu pristupiti softveru
+
+### 4.6. Ostalo
+
+Nije uočena potreba za navođenjem dodatnih nefunkcionalnih zahtjeva.
+
+## 5. SKICE ZASLONA
