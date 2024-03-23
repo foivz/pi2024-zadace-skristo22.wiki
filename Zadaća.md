@@ -71,12 +71,13 @@ U kontekstu odnosa s drugim sustavima, rješenje radi  uz pomoć ISSP-a i vanjsk
 
 Korisnici "BrainBite" sustava za praćenje narudžbi od softvera očekuju:
 
-* Brži i jednostavniji proces naručivanja
+* Prijavu u sustav
 * Mogućnost praćenja statusa narudžbe
 * Slanje povratnih informacija o obrocima
-* Nagrade za recenziranje
+* Nagrade za recenziranje u obliku kupona za plaćanje
 * Praćenje najpopularnijih jela
 * Izvještavanje o brzini pripreme
+* Mogućnost definiranja kataloga i menija
 
 ### 2.3. Karakteristike korisnika
 
@@ -278,3 +279,6 @@ U narednim verzijama će se realizirati ostali zahtjevi s prioritetima 3 i 5, a 
 Nije uočena potreba za navođenjem dodatnih nefunkcionalnih zahtjeva.
 
 ## 5. SKICE ZASLONA
+
+### 5.1. Skica zaslona za prijavu
+
