@@ -282,3 +282,5 @@ Nije uočena potreba za navođenjem dodatnih nefunkcionalnih zahtjeva.
 
 ### 5.1. Skica zaslona za prijavu
 
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/b9b85dab-dd73-4cea-870f-bd28134e92d0" width="600" height="400">
+
