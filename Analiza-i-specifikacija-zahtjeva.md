@@ -94,10 +94,10 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 
 | Identifikator   | FZ-1 |
 |-----------------|------|
-| Zahtjev         |      |
+| Zahtjev         | Sustav će omogućiti prijavu samo korisnicima koji ispunjavaju uvjete |
 | Obrazloženje    |      |
 | Način provjere  |      |
-| Prioritet [1-5] |      |
+| Prioritet [1-5] |   1  |
 | Izvor           |      |
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
