@@ -115,8 +115,8 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-3 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti praćenje statusa narudžbe. |
-| Obrazloženje    | Studenti će svoju narudžbu moći pratiti kroz faze pripreme. Znat će točno je li njihova narudžba zadana, u obradi, pripremljena ili poslužena. |
-| Način provjere  | Svakom statusu narudžbe će biti  |
+| Obrazloženje    | Studenti će svoju narudžbu moći pratiti kroz faze pripreme. Točno će se znati je li narudžba zadana, u obradi, pripremljena ili poslužena. |
+| Način provjere  | Prilikom izmjene statusa narudžbe bit će zabilježeno vrijeme svake izmjene koje će biti vidljive studentima. Tako će se vidjeti koliko treba za svaku aktivnost u posluživanju narudžbe. |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
 
@@ -145,8 +145,8 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-6 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti dodjelu poklon bodova. |
-| Obrazloženje    |  |
-| Način provjere  |  |
+| Obrazloženje    | Nakon svake recenzije studentima će biti dodijeljeni poklon bodovi. Bodove će moći pretvoriti u kupone koji će se koristiti za plaćanje narudžbi. Prilikom svakog plaćanja narudžbe kuponima studentu će se smanjiti raspoloživi saldo. |
+| Način provjere  | Sustav će automatski unijeti dobivene bodove ako je student napisao recenziju. Ako student želi platiti narudžbu kuponima, sustav će provjeriti ima li student dovoljno bodova za plaćanje. Ukoliko nema, sustav će obavijestiti studenta. Ukoliko ima, narudžba će biti plaćena. |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
 
