@@ -109,7 +109,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-2 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti naručivanje hrane. |
-| Obrazloženje    | Studenti će u aplikaciji moći pregledavati ponudu za određeni dan. Nakon odabira obroka, sustav će evidentirati narudžbu. |
+| Obrazloženje    | Studenti će u aplikaciji moći pregledavati ponudu za određeni dan. Nakon odabira obroka, sustav će evidentirati narudžbu koja će ići u rpoces pripreme. |
 | Način provjere  |  |
 | Prioritet [1-5] | 1 |
 | Izvor/Porijeklo | SCVZ |
@@ -221,7 +221,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti definiranje menija za svaki dan u tjednu. |
 | Obrazloženje    | Za svaki dan u tjednu, zaposlenici će definirati tri menija koji će sadržavati po jednu stavku iz kategorija: juha, glavno jelo, prilog, desert. |
-| Način provjere  |  |
+| Način provjere  | Ukoliko zaposlenik ne unese jednu od stavki, sustav će ga upozoriti. Meni će se moći definirati tek nakon što zaposlenik unese sve potrebne stavke. |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
 
