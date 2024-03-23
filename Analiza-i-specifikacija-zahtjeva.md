@@ -98,7 +98,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Obrazloženje    | Sustav će koristiti samo studenti kojima su potvrđena studentska prava u ISSP-u. <br/> Ostali građani neće moći pristupiti aplikaciji, tako će se spriječiti zlouporaba. |
 | Način provjere  | Prilikom prijave će se unositi JMBAG ili podaci s X-ice. Ako podaci odgovaraju studentu koji ima pravo na prehranu u menzi, prijava će biti uspješna. Ako podaci ne odgovaraju studentu koji ima pravo na prehranu u menzi, prijava neće biti uspješna što rezultira vraćanjem na registracijsku stranicu. |
 | Prioritet [1-5] |  1  |
-| Izvor           | SCVZ |
+| Izvor/Porijeklo | SCVZ |
 
 <br/>
 
@@ -108,27 +108,47 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Obrazloženje    | Studenti će u aplikaciji moći pregledavati menije za određeni dan. Nakon odabira menija narudžba se evidentira. |
 | Način provjere  | Kada student naruči meni, zaposlenik menze provjerava je li narudžba zaprimljena. Također, bit će moguće naručiti samo čitav meni umjesto pojedinih stavki. |
 | Prioritet [1-5] | 1 |
-| Izvor           | SCVZ |
+| Izvor/Porijeklo | SCVZ |
 
 <br/>
 
 | Identifikator   | FZ-3 |
 |-----------------|------|
-| Zahtjev         | Sustav će omogućiti recenziranje obroka. |
-| Obrazloženje    | Nakon naručivanja otvorit će se mogućnost recenziranja koja će ostati otvorena 24 sata. Recenzirat će se okus i količina na skali od 1 do 5. Ako student želi, može napisati dodatni komentar uz recenziju. |
-| Način provjere  | Jednu narudžbu može recenzirati samo jedan student koji je stvorio navedenu narudžbu. Nadalje, mora postojati narudžba povezana sa studentom i obrokom koje je naručio. Nakon 24 sata od naručivanja zaključat će se mogućnost recenziranja. |
-| Prioritet [1-5] | 2 |
-| Izvor           | SCVZ |
+| Zahtjev         | Sustav će omogućiti praćenje statusa narudžbe. |
+| Obrazloženje    |  |
+| Način provjere  |  |
+| Prioritet [1-5] |  |
+| Izvor/Porijeklo | SCVZ |
 
 <br/>
 
 | Identifikator   | FZ-4 |
 |-----------------|------|
-| Zahtjev         | Sustav će omogućiti . |
+| Zahtjev         | Sustav će omogućiti recenziranje obroka. |
+| Obrazloženje    | Nakon naručivanja otvorit će se mogućnost recenziranja koja će ostati otvorena 24 sata. Recenzirat će se okus i količina na skali od 1 do 5. Ako student želi, može napisati dodatni komentar uz recenziju. |
+| Način provjere  | Jednu narudžbu može recenzirati samo jedan student koji je stvorio navedenu narudžbu. Nadalje, mora postojati narudžba povezana sa studentom i obrokom koje je naručio. Nakon 24 sata od naručivanja zaključat će se mogućnost recenziranja. |
+| Prioritet [1-5] | 2 |
+| Izvor/Porijeklo | SCVZ |
+
+<br/>
+
+| Identifikator   | FZ-5 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti brisanje obroka koji nemaju zadovoljavajuću ocjenu. |
+| Obrazloženje    | Voditelj menze će moći kontrolirati ponude hrane. Ako neki obrok ima ocjenu nižu od ocjene određene od strane SCVZ-a, obrok se briše iz ponude. |
+| Način provjere  | Sustav provjerava je li dobivena ocjena manja od ocjene određene od strane SCVZ-a. Ukoliko je ocjena manja, sustav SCVZ-u predlaže brisanje obroka iz ponude. Prije nego što se obrok trajno obriše, sustav će zatražiti potvrdu o brisanju što će spriječiti slučajna brisanja. |
+| Prioritet [1-5] | 2 |
+| Izvor/Porijeklo | SCVZ |
+
+<br/>
+
+| Identifikator   | FZ-6 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti dodjelu poklon bodova. |
 | Obrazloženje    |  |
 | Način provjere  |  |
 | Prioritet [1-5] |  |
-| Izvor           | SCVZ |
+| Izvor/Porijeklo | SCVZ |
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
