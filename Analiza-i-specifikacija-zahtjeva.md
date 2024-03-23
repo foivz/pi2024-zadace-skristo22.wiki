@@ -120,6 +120,15 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Prioritet [1-5] | 2 |
 | Izvor           | SCVZ |
 
+<br/>
+
+| Identifikator   | FZ-4 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti . |
+| Obrazloženje    |  |
+| Način provjere  |  |
+| Prioritet [1-5] |  |
+| Izvor           | SCVZ |
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
