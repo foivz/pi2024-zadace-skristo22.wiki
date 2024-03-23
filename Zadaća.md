@@ -115,9 +115,9 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-3 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti praćenje statusa narudžbe. |
-| Obrazloženje    |  |
-| Način provjere  |  |
-| Prioritet [1-5] |  |
+| Obrazloženje    | Studenti će svoju narudžbu moći pratiti kroz faze pripreme. Znat će točno je li njihova narudžba zadana, u obradi, pripremljena ili poslužena. |
+| Način provjere  | Svakom statusu narudžbe će biti  |
+| Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
 
 <br/>
@@ -147,8 +147,39 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Zahtjev         | Sustav će omogućiti dodjelu poklon bodova. |
 | Obrazloženje    |  |
 | Način provjere  |  |
-| Prioritet [1-5] |  |
+| Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
+
+<br/>
+
+| Identifikator   | FZ-7 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti prikaz raspoloživih poklon bodova. |
+| Obrazloženje    |  |
+| Način provjere  |  |
+| Prioritet [1-5] | 2 |
+| Izvor/Porijeklo | SCVZ |
+
+<br/>
+
+| Identifikator   | FZ-8 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti ispis izvještaja o najpopularnijim obrocima za određen period. |
+| Obrazloženje    |  |
+| Način provjere  |  |
+| Prioritet [1-5] | 3 |
+| Izvor/Porijeklo | SCVZ |
+
+<br/>
+
+| Identifikator   | FZ-9 |
+|-----------------|------|
+| Zahtjev         | Sustav će omogućiti prikaz brzine pripreme jela. |
+| Obrazloženje    |  |
+| Način provjere  |  |
+| Prioritet [1-5] | 4 |
+| Izvor/Porijeklo | SCVZ |
+
 
 ### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
