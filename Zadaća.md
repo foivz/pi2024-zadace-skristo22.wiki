@@ -17,12 +17,12 @@ Naručitelj (SCVZ) mora biti siguran da su zahtjevi u dokumentu u skladu s njego
 ### 1.2. Opseg
 
 Problemska domena kojom se bavi softversko rješenje je sustav za praćenje narudžbi. Rješenje će omogućiti studentima jednostavno naručivanje hrane putem aplikacije, dok će osoblju restorana pružiti alate za učinkovito upravljanje narudžbama. Najveći problemi trenutnog sustava su:
-* Nemogućnost praćenja prefenrecija i povratnih informacija studenata
+* Nemogućnost praćenja preferencija i povratnih informacija studenata
 * Neefikasno rukovanje narudžbama i jelovnicima
 * Dugotrajno čekanje
 * Nedostatak izvještaja o brzini pripreme
 
-Novi sustav, nazvan "BrainBite", je zamišljen kao novo rješenje koje uvodi mnoge funkcionalnosti koje će otkloniti navedene probleme. Studenti će se prijavljivati u aplikaciju pomoću X-ice ili na temelju JMBAG-a i unaprijed zadane lozinke. Prava na subvenciju u menzi studenata će se provjeravati u skladu s Informacijskim sustavom studentskih prava (ISSP). Pri svakom naručivanju će moći recenzirati jela na skali od 1 do 5. Ocjenjivat će se okus i poslužena količina uz što će studenti moći napisati komentar ako žele. Zbog sigurnosti u sustavu mora postojati točno jedna narudžba za točno jednog studenta koji je naručio određeno jelo kako bi mogao ostaviti recenziju. Ako je narudžba starija od 24 sata, student ju neće moći recenzirati. U slučaju da seustanovi da je neki jelovnik dobio ocjenu koja nije prihvatljiva, voditelj menze će biti obaviješten. Studenti će moći dobiti nagradu za recenziranje u obliku poklon bodova koji se mogu iskoristiti kao kuponi za plaćanje. Problem dugotrajnog čekanja će se riješiti uvođenjem _à la carte_ narudžbi koje se stavraju putem aplikacije umjesto naručivanja na blagajni. Uz to će biti moguće praćenje statusa narudžbe, a mogući statusi su:
+Novi sustav, nazvan "BrainBite", je zamišljen kao novo rješenje koje uvodi mnoge funkcionalnosti koje će otkloniti navedene probleme. Studenti će se prijavljivati u aplikaciju pomoću X-ice ili na temelju JMBAG-a i unaprijed zadane lozinke, a zaposlenici pomoću korisničkog imena i lozinke. Prava na subvenciju u menzi studenata će se provjeravati u skladu s Informacijskim sustavom studentskih prava (ISSP). Pri svakom naručivanju studenti će moći recenzirati jela na skali od 1 do 5. Ocjenjivat će se okus i poslužena količina uz što će studenti moći napisati komentar ako žele. Zbog sigurnosti u sustavu mora postojati točno jedna narudžba za točno jednog studenta koji je naručio određeno jelo kako bi mogao ostaviti recenziju. Ako je narudžba starija od 24 sata, student ju neće moći recenzirati. U slučaju da se ustanovi da je neki jelovnik dobio ocjenu koja nije prihvatljiva, voditelj menze će biti obaviješten. Studenti će moći dobiti nagradu za recenziranje u obliku poklon bodova koji se mogu iskoristiti kao kuponi za plaćanje. Problem dugotrajnog čekanja će se riješiti uvođenjem _à la carte_ narudžbi koje se stavraju putem aplikacije umjesto naručivanja na blagajni. Uz to će biti moguće praćenje statusa narudžbe, a mogući statusi su:
 
 |Status |
 |-------------- | 
@@ -31,7 +31,7 @@ Novi sustav, nazvan "BrainBite", je zamišljen kao novo rješenje koje uvodi mno
 |Jelo pripremljeno|
 |Posluženo|
 
-Uvid u brzinu pripreme i najpopularnija jela je vrlo važno zbog povećanja kvalitete usluge i raznovrsnosti ponude. Ponude će definirati zaposlenici, a za svaki dan u tjednu će se kreirati tri menija koji moraju sadržavati sljedeće:
+Uvid u brzinu pripreme i najpopularnija jela je vrlo važno zbog povećanja kvalitete usluge i raznovrsnosti ponude. Katalog jela će definirati zaposlenici, a za svaki dan u tjednu će se kreirati tri menija koji moraju sadržavati sljedeće:
 
 |Stavke menija |
 |--------------|
@@ -43,22 +43,20 @@ Uvid u brzinu pripreme i najpopularnija jela je vrlo važno zbog povećanja kval
 ### 1.3. Definicije, akronimi i skraćenice
 
 * **SCVZ** - Studentski centar Varaždin
-* **à la carte** - sustav restoranskog poslovanja koji se temelji na narudžbi jela iz jelovnika
+* **à la carte** - jelovnik sa ukupnom gastronomskom ponudom i naznačenim cijenama
 * **X-ica** - neformalni naziv za studentsku iskaznicu
 * **ISSP** - Informacijski sustav studentskih prava
 
 ### 1.4. Reference
 
-IEE neki kurac - 
-Korisnički zahtjev za Sustav za praćenje narudžbi u studentskom restoranu - 
+- “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 <br/>
+- Korisnički zahtjev za Sustav za praćenje narudžbi u studentskom restoranu - https://elf.foi.hr/pluginfile.php/201855/mod_resource/content/11/Zadatak%20-%20SCVZ.pdf
 
 ### 1.5. Struktura dokumenta
 
-U 2. poglavlju detaljnije opisujemo novi sustav te njegovu interakciju i povezanost s drugim informacijskim sustavima. Navode se tehnologije koje će sustav koristiti kao i tko će ga koristiti. Uz to postoje brojna ograničenja kojih se moramo pridržavati pri izradi sustava. U nastavku dokumenta navode se i glavne funkcionalnosti koje korisnik očekuje od novog sustava. <br/><br/>
-
-U 3. poglavlju će biti navedeni funkcionalni zahtjevi koji će pomoći razvojnom timu pri izgradnji sustava.<br/><br/>
-U 4. poglavlju <br/><br/>
-U 5. poglavlju <br/><br/>
+U 2. poglavlju detaljnije opisujemo novi sustav te njegovu interakciju i povezanost s drugim informacijskim sustavima. Navode se tehnologije koje će sustav koristiti kao i tko će ga koristiti. Uz to postoje brojna ograničenja kojih se moramo pridržavati pri izradi sustava. U nastavku dokumenta navode se i glavne funkcionalnosti koje korisnik očekuje od novog sustava. <br/>
+U 3. poglavlju će biti navedeni funkcionalni zahtjevi koji će pomoći razvojnom timu pri izgradnji sustava. Zahtjevi će biti detaljno opisani s obrazloženjem, načinima provjere i razinom prioriteta. <br/>
+U 4. poglavlju će biti navedeni svi nefunkcionalni zahjtevi vezani uz izgled, performanse, upotrebljivost i sigurnost sustava. <br/> U 5. poglavlju će biti prikazane skice zaslona različitih funkcionalnih zahtjeva. Skice će poslužiti kao vizualizacija aplikacije, a ne kao prototip ili završni dizajn.
 
 ## 2. OPĆENITI OPIS
 
@@ -85,11 +83,12 @@ Osnovni korisnici sustava su studenti koji svakodnevno naručuju hranu u menzi. 
  
 ### 2.4. Ograničenja
 
-"BrainBite" bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) koji su zaštićeni GDPR-om, stoga treba ograničiti pristup tako da samo studenti i zaposlenici bi imali pristup takvim podacima. Pristup aplikaciji će imati samo studenti koji ispunjavaju uvjete, točnije kojima je potvrđena valjanost studentskih prava. Recenziranje jela će biti moguće unutar 24 sata od naručivanja, nakon toga student neće biti u mogućosti dati povratnu informaciju. Zlouporaba sustava će se spriječiti tako da narudžbu student može recenzirati samo jednom uz uvjet da je u sustavu ta narudžba povezana s tim studentom. S obzirom da studenti s dobivenim bodovima mogu plaćati narudžbe, nakon plaćanja studentu će se smanjiti saldo kupona. Nadalje, kada se evidentira uobičajena narudžba za studenta moći će se upisati isključivo narudžba čitavog menija, a ne pojede stavke menija. Svaki meni mora sadržavati po jednu stavku iz svake kategorije koja je navedena u opsegu zahtjeva.
+* "BrainBite" bi sadržavao privatne podatke studenata (podaci s X-ice ili JMBAG i lozinka) koji su zaštićeni GDPR-om, stoga treba ograničiti pristup tako da samo studenti i zaposlenici bi imali pristup takvim podacima. Pristup aplikaciji će imati samo studenti koji ispunjavaju uvjete, točnije kojima je potvrđena valjanost studentskih prava.
+* Za pravilno funkcioniranje sustava treba osigurati pravilnu povezanost s ostalim sustavima i tehnologijama koje će "BrainBite" koristiti. Takav hardver ne smije biti zastarjel kako bi se omogućila povezanost i pouzdanost sustava.
 
 ### 2.5. Pretpostavke i ovisnosti
 
-Tijekom izrade sustava se ne očekuje unaprijeđenje tehnologija koje će se koristiti te se ne očekivaju veće promjene koje će dovesti do problema u radu sustava.
+Tijekom izrade sustava se ne očekuje unaprijeđenje tehnologija koje će se koristiti te se ne očekuju veće promjene koje će dovesti do problema u radu sustava.
 
 ### 2.6. Ostalo
 
@@ -100,7 +99,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-1 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti prijavu samo korisnicima koji ispunjavaju uvjete. |
-| Obrazloženje    | Sustav će koristiti samo studenti kojima su potvrđena studentska prava u ISSP-u. <br/> Ostali građani neće moći pristupiti aplikaciji, tako će se spriječiti zlouporaba. |
+| Obrazloženje    | Sustav će koristiti samo studenti kojima su potvrđena prava subvencije u menzi u ISSP-u. <br/> Ostali građani neće moći pristupiti aplikaciji, tako će se spriječiti zlouporaba. |
 | Način provjere  | Prilikom prijave će se unositi JMBAG ili podaci s X-ice. Ako podaci odgovaraju studentu koji ima pravo na subvenciju u menzi, prijava će biti uspješna. Ako podaci ne odgovaraju studentu koji ima pravo na subvenciju u menzi, prijava neće biti uspješna što rezultira vraćanjem na registracijsku stranicu. |
 | Prioritet [1-5] |  1  |
 | Izvor/Porijeklo | SCVZ |
@@ -111,7 +110,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti naručivanje hrane. |
 | Obrazloženje    | Studenti će u aplikaciji moći pregledavati ponudu za određeni dan. Nakon odabira obroka, sustav će evidentirati narudžbu koja će ići u proces pripreme. |
-| Način provjere  | Ako nakon pregledavanja ponude student naruči obrok i plati, sustav će evidentirati narudžbu te poslati ispisati povratnu informaciju da je narudžba zaprimljena. |
+| Način provjere  | Ako nakon pregledavanja ponude student naruči obrok i potvrdi narudžbu, sustav će evidentirati narudžbu te poslati ispisati povratnu informaciju da je narudžba zaprimljena. Ako narudžba nije potvrđena od strane studenta, narudžba se neće poslati u daljnju obradu. |
 | Prioritet [1-5] | 1 |
 | Izvor/Porijeklo | SCVZ |
 
@@ -121,7 +120,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti praćenje statusa narudžbe. |
 | Obrazloženje    | Studenti će svoju narudžbu moći pratiti kroz faze pripreme. Točno će se znati je li narudžba zadana, u obradi, pripremljena ili poslužena. |
-| Način provjere  | Prilikom izmjene statusa narudžbe bit će zabilježeno vrijeme svake izmjene koje će biti vidljive studentima. Tako će se vidjeti koliko treba za svaku aktivnost u posluživanju narudžbe. |
+| Način provjere  | Prilikom izmjene statusa narudžbe bit će zabilježeno vrijeme svake izmjene. Vrijeme izmjene i status će biti vidljivo studentima. |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
 
@@ -140,7 +139,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-5 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti brisanje obroka koji nemaju zadovoljavajuću ocjenu. |
-| Obrazloženje    | Voditelj menze će moći kontrolirati ponude hrane. Ako neki obrok ima ocjenu nižu od ocjene određene od strane SCVZ-a, obrok se briše iz ponude. |
+| Obrazloženje    | SCVZ će moći kontrolirati ponude hrane. Ako neki obrok ima ocjenu nižu od ocjene određene od strane SCVZ-a, obrok se briše iz ponude. |
 | Način provjere  | "BrainBite" provjerava je li dobivena ocjena manja od ocjene određene od strane SCVZ-a. Ukoliko je ocjena manja, sustav SCVZ-u predlaže brisanje obroka iz ponude. Prije nego što se obrok trajno obriše, sustav će zatražiti potvrdu o brisanju što će spriječiti slučajna brisanja. |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
@@ -160,18 +159,17 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-7 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti plaćanje narudžbe kuponima. |
-| Obrazloženje    | "BrainBite" će studentima nuditi opciju plaćanja narudžbe dodijeljenim kuponima. Navedena opcija potiče studente da pišu povratne informacije. |
+| Obrazloženje    | "BrainBite" će studentima nuditi opciju plaćanja narudžbe dodijeljenim kuponima. |
 | Način provjere  | Ako student želi platiti narudžbu kuponima, sustav će provjeriti ima li student dovoljno bodova za plaćanje. Ukoliko nema, sustav će obavijestiti studenta. Ukoliko ima, narudžba će biti plaćena. Prilikom svakog plaćanja narudžbe kuponima studentu će se smanjiti raspoloživi saldo. |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
-
 
 <br/>
 
 | Identifikator   | FZ-8 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti prikaz raspoloživih poklon bodova. |
-| Obrazloženje    | Sustav će pratiti bodove koje student dobije nakon recenziranja obroka. Studentu će se prikazati koliko bodova ima. Također će biti vidljiva konverzija bodova u kupone. |
+| Obrazloženje    | Sustav će pratiti bodove koje student dobije nakon recenziranja obroka. Studentu će se prikazati koliko bodova ima. Također će biti vidljiv raspoloživi saldo kupona. |
 | Način provjere  | Nakon što student plati obrok kuponom, sustav će oduzeti naplaćenu vrijednost obroka od ukupnog salda. Potom će sustav ažurirati broj bodova. Prikazat će se novo stanje ukupnih bodova. |
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
@@ -181,25 +179,25 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Identifikator   | FZ-9 |
 |-----------------|------|
 | Zahtjev         | Sustav će omogućiti uvid u najpopularnije obroke za određeni period. |
-| Obrazloženje    | Zaposlenici će moći pratiti najpopularnije obroke za određeni dan, tjedan ili mjesec. Tako će moći prilagoditi katalog prema preferencijama studenata. |
-| Način provjere  | Sustav će računati koliko puta su sva dostupna jela naručena. Zatim će prikazati obrok koji je najpopularniji među studentima, točnije obrok koji je najviše puta naručen. |
+| Obrazloženje    | Zaposlenici će moći pratiti najpopularnije obroke za određeni dan, tjedan ili mjesec. Sustav će ispisati listu obroka koji su najviše puta naručeni. |
+| Način provjere  | Sustav će računati koliko puta su sva dostupna jela naručena. Zatim će prikazati obroke koji su najpopularniji među studentima. |
 | Prioritet [1-5] | 3 |
 | Izvor/Porijeklo | SCVZ |
 
 <br/>
 
 | Identifikator   | FZ-10 |
-|-----------------|------|
+|-----------------|-------|
 | Zahtjev         | Sustav će omogućiti izvještaj o brzini pripreme jela. |
 | Obrazloženje    | Na zahtjev zaposlenika, "BrainBite" će ispisati izvještaj o brzini pripreme jela. Izvještaj će pružiti uvid zaposlenicima u efikasnost posluživanja narudžbi. |
-| Način provjere  | Sustav će analizirati koliko dugo se narudžbe prosječno nalaze u statusu "u obradi". Zatim će ispisati izvještaj s podacima o brzini pripreme. |
+| Način provjere  | Sustav će analizirati koliko se dugo narudžbe prosječno nalaze u statusu "u obradi". Zatim će ispisati izvještaj s podacima o brzini pripreme. |
 | Prioritet [1-5] | 4 |
 | Izvor/Porijeklo | SCVZ |
 
 <br/>
 
 | Identifikator   | FZ-11 |
-|-----------------|------|
+|-----------------|-------|
 | Zahtjev         | Sustav će omogućiti evidentiranje uobičajenih narudžbi. |
 | Obrazloženje    | Zaposlenici će moći evidentirati ako određeni student često naručuje isti obrok na blagajni. Bit će moguće naručiti samo čitav meni umjesto pojedinih stavki. |
 | Način provjere  | Zaposlenik će morati zabilježiti na kojeg studenta se narudžba odnosi pomoću identifikacijskog broja X-ice. Sustav će provjeriti je li naručen čitav meni. Ako je naručen meni, narudžba će se evidentirati za navedenog studenta. |
@@ -209,7 +207,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 <br/>
 
 | Identifikator   | FZ-12 |
-|-----------------|------|
+|-----------------|-------|
 | Zahtjev         | Sustav će omogućiti definiranje kataloga. |
 | Obrazloženje    | Zaposlenici će imati mogućnost definiranja kataloga svih dostupnih obroka dodavanjem novih obroka. Također će se moći brisati obroci iz kataloga. |
 | Način provjere  | Nakon svake izmjene kataloga sustav će ažurirati ponudu. Prije brisanja obroka, sustav će od korisnika tražiti potvrdu za brisanje. |
@@ -219,7 +217,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 <br/>
 
 | Identifikator   | FZ-13 |
-|-----------------|------|
+|-----------------|-------|
 | Zahtjev         | Sustav će omogućiti definiranje menija za svaki dan u tjednu. |
 | Obrazloženje    | Za svaki dan u tjednu, zaposlenici će definirati tri menija koji će sadržavati po jednu stavku iz kategorija: juha, glavno jelo, prilog, desert. |
 | Način provjere  | Ukoliko zaposlenik ne unese jednu od stavki, sustav će ga upozoriti. Meni će se moći definirati tek nakon što zaposlenik unese sve potrebne stavke. |
@@ -254,12 +252,12 @@ U narednim verzijama će se realizirati ostali zahtjevi s prioritetima 3 i 5, a 
 ### 4.1. Izgled softvera
 
 * **NFZ-1** - Sustav će uspostaviti interakciju s korisnikom uz pomoć grafičkog sučelja.
-* **NFZ-2** - Sustav će biti napravljen u modernom stilu s jasnim i jednostavnim ikonama i dobro ograniziranim rasporedom elemenata
+* **NFZ-2** - Sustav će biti napravljen u modernom stilu s jasnim i jednostavnim ikonama.
 
 ### 4.2. Upotrebljivost softvera
 
 * **NFZ-3** - Sustav će imati sučelje koje je intuitivno za korištenje
-* **NFZ-4** - Sustav će korisnicima nuditi opciju omogućavanja visokog kontrasta koje će pomoći osobama sa slabijim vidom ili disleksijom
+* **NFZ-4** - Sustav će korisnicima nuditi opciju omogućavanja visokog kontrasta teksta koje će pomoći osobama sa slabijim vidom ili disleksijom
 
 ### 4.3. Performanse softvera
 
