@@ -104,7 +104,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Prioritet [1-5] |  1  |
 | Izvor/Porijeklo | SCVZ |
 
-<br/>
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/b9b85dab-dd73-4cea-870f-bd28134e92d0" width="700" height="450">
 
 | Identifikator   | FZ-2 |
 |-----------------|------|
@@ -134,7 +134,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
 
-<br/>
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/c39b2391-28de-4ca4-8ae9-30fe64b436fd" width="500" height="650">
 
 | Identifikator   | FZ-5 |
 |-----------------|------|
@@ -174,7 +174,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Prioritet [1-5] | 2 |
 | Izvor/Porijeklo | SCVZ |
 
-<br/>
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/23e94af2-bf4d-4489-b68e-2a6cb0dcdbb9" width="500" height="650">
 
 | Identifikator   | FZ-9 |
 |-----------------|------|
@@ -184,7 +184,7 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 | Prioritet [1-5] | 3 |
 | Izvor/Porijeklo | SCVZ |
 
-<br/>
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/6f9369a7-0a31-410e-8801-ae966214fbe5" width="700" height="450">
 
 | Identifikator   | FZ-10 |
 |-----------------|-------|
