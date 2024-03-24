@@ -85,11 +85,11 @@ Osnovni korisnici sustava su studenti koji svakodnevno naručuju hranu u menzi. 
  
 ### 2.4. Ograničenja
 
-"BrainBite" bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) koji su zaštićeni GDPR-om, stoga treba ograničiti pristup tako da samo studenti i zaposlenici bi imali pristup takvim podacima. Pristup aplikaciji će imati samo studenti koji ispunjavaju uvjete, točnije kojima je potvrđena valjanost studentskih prava. Recenziranje jela će biti moguće unutar 24 sata od naručivanja, nakon toga student neće biti u mogućosti dati povratnu informaciju. Zlouporaba sustava će se spriječiti tako da narudžbu student može recenzirati samo jednom uz uvjet da je u sustavu ta narudžba povezana s tim studentom. S obzirom da studenti s dobivenim bodovima mogu plaćati narudžbe, nakon plaćanja studentu će se smanjiti saldo kupona. Nadalje, kada se evidentira uobičajena narudžba za studenta moći će se upisati isključivo narudžb čitavog menija, a ne pojede stavke menija. Svaki meni mora sadržavati po jednu stavku iz svake kategorije koja je navedena u opsegu zahtjeva.
+"BrainBite" bi sadržavao privatne podatke studenata (informacije s X-ice ili JMBAG) koji su zaštićeni GDPR-om, stoga treba ograničiti pristup tako da samo studenti i zaposlenici bi imali pristup takvim podacima. Pristup aplikaciji će imati samo studenti koji ispunjavaju uvjete, točnije kojima je potvrđena valjanost studentskih prava. Recenziranje jela će biti moguće unutar 24 sata od naručivanja, nakon toga student neće biti u mogućosti dati povratnu informaciju. Zlouporaba sustava će se spriječiti tako da narudžbu student može recenzirati samo jednom uz uvjet da je u sustavu ta narudžba povezana s tim studentom. S obzirom da studenti s dobivenim bodovima mogu plaćati narudžbe, nakon plaćanja studentu će se smanjiti saldo kupona. Nadalje, kada se evidentira uobičajena narudžba za studenta moći će se upisati isključivo narudžba čitavog menija, a ne pojede stavke menija. Svaki meni mora sadržavati po jednu stavku iz svake kategorije koja je navedena u opsegu zahtjeva.
 
 ### 2.5. Pretpostavke i ovisnosti
 
-Tijekom izrade sustava se ne očekuje unaprijeđenje tehnologija koje će se koristiti. Jedine izmjene koje će se događati su izmjene ponude hrane jer se meni mijenja svaki dan te uvođenjem novih ponuda i uklanjanjem onih koje nisu dostigle očekivane recenzije neće utjecati na samu strukturu sustava. Ne očekivaju se veće promjene koje će dovesti do problema u radu sustava.
+Tijekom izrade sustava se ne očekuje unaprijeđenje tehnologija koje će se koristiti te se ne očekivaju veće promjene koje će dovesti do problema u radu sustava.
 
 ### 2.6. Ostalo
 
@@ -282,5 +282,16 @@ Nije uočena potreba za navođenjem dodatnih nefunkcionalnih zahtjeva.
 
 ### 5.1. Skica zaslona za prijavu
 
-<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/b9b85dab-dd73-4cea-870f-bd28134e92d0" width="600" height="400">
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/b9b85dab-dd73-4cea-870f-bd28134e92d0" width="700" height="450">
 
+### 5.2. Skica zaslona za recenziranje obroka
+
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/c39b2391-28de-4ca4-8ae9-30fe64b436fd" width="500" height="650">
+
+### 5.3. Skica stanja bodova
+
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/23e94af2-bf4d-4489-b68e-2a6cb0dcdbb9" width="500" height="650">
+
+### 5.4. Skica najpopularnijih obroka 
+
+<img src="https://github.com/foivz/pi2024-zadace-skristo22/assets/162181861/6f9369a7-0a31-410e-8801-ae966214fbe5" width="700" height="450">
