@@ -188,9 +188,9 @@ Nije uočena potreba za objašnjenjem drugih aspekata.
 
 | Identifikator   | FZ-10 |
 |-----------------|-------|
-| Zahtjev         | Sustav će omogućiti izvještaj o brzini pripreme jela. |
-| Obrazloženje    | Na zahtjev zaposlenika, "BrainBite" će ispisati izvještaj o brzini pripreme jela. Izvještaj će pružiti uvid zaposlenicima u efikasnost posluživanja narudžbi. |
-| Način provjere  | Sustav će analizirati koliko se dugo narudžbe prosječno nalaze u statusu "u obradi". Zatim će ispisati izvještaj s podacima o brzini pripreme. |
+| Zahtjev         | Sustav će omogućiti prikaz izvještaja o brzini pripreme jela. |
+| Obrazloženje    | Na zahtjev zaposlenika, "BrainBite" će prikazati izvještaj o brzini pripreme jela. Izvještaj će pružiti uvid zaposlenicima u efikasnost posluživanja narudžbi. |
+| Način provjere  | Sustav će analizirati koliko se dugo narudžbe prosječno nalaze u statusu "u obradi". Zatim će prikazati izvještaj s podacima o brzini pripreme. |
 | Prioritet [1-5] | 4 |
 | Izvor/Porijeklo | SCVZ |
 
@@ -262,7 +262,7 @@ U narednim verzijama će se realizirati ostali zahtjevi s prioritetima 3 i 5, a 
 ### 4.3. Performanse softvera
 
 * **NFZ-5** - Sustav će biti dostupan korisnicima isključivo tijekom radnog vremena studentskog restorana
-* **NFZ-6** - Sustav će morati biti vrlo precizan kada je u pitanju računanje cijene ili statističkih podataka.
+* **NFZ-6** - Sustav će biti precizan na dvije decimale kada je u pitanju računanje cijene ili statističkih podataka.
 
 ### 4.4. Izvođenje softvera i okruženje
 
