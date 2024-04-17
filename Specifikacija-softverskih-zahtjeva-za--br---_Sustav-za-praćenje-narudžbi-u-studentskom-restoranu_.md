@@ -1,4 +1,3 @@
-# Specifikacija softverskih zahtjeva za <br/> _Sustav za praćenje narudžbi u studentskom restoranu_
 
 <p align="right">
 <b>Kolegij</b>: Programsko inženjerstvo <br/>
